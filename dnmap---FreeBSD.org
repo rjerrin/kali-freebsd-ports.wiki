@@ -10,7 +10,10 @@ Usually you would want this if you have to scan a large group of hosts and you h
 Installation
  
 dnmap is not yet added in FreeBSD ports, you can get the port file from here
-https://github.com/rjerrin/kali-freebsd-ports/tree/master/dnmap . Install the port as usual :  make install clean
+https://github.com/rjerrin/kali-freebsd-ports/tree/master/dnmap . Install the port as usual :  
+
+$ cd dnmap
+$ make install clean
  
 Usage
  
