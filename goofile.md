@@ -1,6 +1,6 @@
 	
 
-# # #** goofile **– source : [http://code.google.com/p/goofile/](http://code.google.com/p/goofile/)
+# # #** goofile **– source : https://github.com/rjerrin/scripts 
 
 Tool written in python to search for a file type in a domain using google search results. it has been modified to use the python requests module.
 
